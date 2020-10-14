@@ -1,6 +1,6 @@
 # Android application manual
 
-[[images/app_settings.jpg]]
+[[images/app_settings.jpg | width=640]]
 
 ---
 
