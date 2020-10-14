@@ -1,6 +1,6 @@
 # Clickhouse server configuration
 
-### [Clickhouse homepage](https://clickhouse.tech/)
+### [Clickhouse Home](https://clickhouse.tech/)
 ### [Official documentation](https://clickhouse.tech/docs/en/)
 
 ### <span style="color:red">*All shell command below must be executed with root rights (e.g. sudo)*</span>
