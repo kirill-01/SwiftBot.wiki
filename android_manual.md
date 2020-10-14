@@ -1,5 +1,6 @@
 # Android application manual
 
+[[images/app_settings.jpg]]
 
 ---
 
