@@ -56,4 +56,4 @@ CREATE TABLE `balances` (`d` Date, `ts` DateTime('Europe/Moscow'),`currency` Int
 certbot certonly
 ```
 
-## SWIFT.bot - [Back to home](Home.md)
+## SWIFT.bot - [Back to home](Home)

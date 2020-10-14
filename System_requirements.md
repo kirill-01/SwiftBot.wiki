@@ -10,8 +10,8 @@ In addition, a **static IP address and a very good Internet channel are required
 
 OS: Ubuntu 20.04 is required for [release packages]().
 
-If you are [building from sources](build_from_source.md) - it does not matter.
+If you are [building from sources](build_from_source) - it does not matter.
 
 ### Root access required!
 
-## SWIFT.bot - [Back to home](Home.md)
+## SWIFT.bot - [Back to home](Home)

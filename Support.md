@@ -16,4 +16,4 @@ GitHub: [Wounderer](https://github.com/Wounderer)
 
 ---
 
-## SWIFT.bot - [Back to home](Home.md)
+## SWIFT.bot - [Back to home](Home)

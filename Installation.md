@@ -17,7 +17,7 @@ apt update && apt install curl certbot nginx php7.4 php7.4-fpm mysql-server comp
 Clickhouse server is used to store the history of quotes and instant analysis of data on rates.
 **Please follow the instructions on the link below to install and configure clickhouse:**
 
-[Clickhouse server configuration](clickhouse_config.md)
+[Clickhouse server configuration](clickhouse_config)
 
 
  
@@ -25,34 +25,34 @@ Clickhouse server is used to store the history of quotes and instant analysis of
 
 NGINX server used to manage connections to the server. **Please follow the instructions on the link below to correctly configure NGINX**
 
-[NGINX configuration description](nginx_config.md)
+[NGINX configuration description](nginx_config)
 
 
 ## MySQL database
 
 MySQL server used to you data, such as orders history, system settings, accounts data. **Please follow the instructions on the link below to correctly configure MySQL server**
 
-[MySQL configuration description](mysql_config.md)
+[MySQL configuration description](mysql_config)
 
 ## Crossbar.io
 
 Crossbar.io is a heart of IPC. **Please follow the instructions on the link below to correctly configure Crossbar.io**
 
-[Crossbar onfiguration description](crossbar_config.md)
+[Crossbar onfiguration description](crossbar_config)
 
 
 ## SWIFT.bot package
 
 Package installation process.
 
-#### [Download deb](https://github.com/Wounderer/SwiftBot/releases/download/v2.0.2046/core.deb) package release or [build it local](build_from_source.md)
+#### [Download deb](https://github.com/Wounderer/SwiftBot/releases/download/v2.0.2046/core.deb) package release or [build it local](build_from_source)
 
 ```shell script
 dpkg -i core.deb
 ```
 
 Configure system as it described here:
-[SWIFT.BOT system configuration file](Settings.md)
+[SWIFT.BOT system configuration file](Settings)
 
 
 #### Enable services
@@ -68,4 +68,4 @@ systemctl restart swift-orderbooks-proxy swift-worker-settingshost swift-worker-
 ```
 
 
-## SWIFT.bot - [Back to home](Home.md)
+## SWIFT.bot - [Back to home](Home)

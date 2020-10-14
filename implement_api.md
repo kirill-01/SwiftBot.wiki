@@ -13,4 +13,4 @@
 
 ---
 
-## SWIFT.bot - [Back to home](../HomePage.md)
+## SWIFT.bot - [Back to home](../HomePage)

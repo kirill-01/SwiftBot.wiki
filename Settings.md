@@ -186,4 +186,4 @@ WAMP server name (hostname or address)
 ___
 
 
-## SWIFT.bot - [Back to home](Home.md)
+## SWIFT.bot - [Back to home](Home)
