@@ -29,4 +29,4 @@ We sell on one exchange at a predicted price, look for a pair opportunity to buy
 ---
 ---
 
-## SWIFT.bot - [Back to home](../Home)
+## SWIFT.bot - [Back to home](Home)

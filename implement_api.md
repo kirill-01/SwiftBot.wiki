@@ -13,4 +13,4 @@
 
 ---
 
-## SWIFT.bot - [Back to home](../Home)
+## SWIFT.bot - [Back to home](Home)
