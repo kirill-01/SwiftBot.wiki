@@ -23,4 +23,4 @@ flush privileges;
 mysql -u mysql_user -p mysqlpassword createddbname < /opt/swiftbot/swiftbot.sql
 ```
 
-## SWIFT.bot - [Back to home](HomePage.md)
+## SWIFT.bot - [Back to home](Home.md)

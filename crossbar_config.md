@@ -369,4 +369,4 @@ Change **someusername** and **someuserpass** to you own values and do not forget
 
 ```
 
-## SWIFT.bot - [Back to home](HomePage.md)
+## SWIFT.bot - [Back to home](Home.md)

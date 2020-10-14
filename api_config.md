@@ -1,4 +1,4 @@
 # Configuring exchanges API accounts
 
 
-## SWIFT.bot - [Back to home](HomePage.md)
+## SWIFT.bot - [Back to home](Home.md)

@@ -68,4 +68,4 @@ systemctl restart swift-orderbooks-proxy swift-worker-settingshost swift-worker-
 ```
 
 
-## SWIFT.bot - [Back to home](HomePage.md)
+## SWIFT.bot - [Back to home](Home.md)

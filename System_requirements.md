@@ -14,4 +14,4 @@ If you are [building from sources](build_from_source.md) - it does not matter.
 
 ### Root access required!
 
-## SWIFT.bot - [Back to home](HomePage.md)
+## SWIFT.bot - [Back to home](Home.md)
