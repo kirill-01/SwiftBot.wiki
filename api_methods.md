@@ -639,21 +639,159 @@ swift.orders.feed.windows.snapshot
 
 # Unified exchange api interface
 
-### API Client status
-swift.api.rpc.0.status
+## API Client status
 
-### Make synchronous request to api and wait for result 
+Receive API client status
+
+|  |  |
+|--------------------------------|---| 
+| Request path                   | **swift.api.rpc.[EXCHANGE_ID].status** |
+| Request params                 | **None** |
+| Request params possible values | **None** |
+| Request example                |  ****swift.api.rpc.1.status**** |
+| Response type                  |  [JSON object](#resonse-types) |
+#### Response example:
+```json
+{
+  "async_uid": "100000000",
+  "exchange_id" : "1",
+  "status": "1",
+  "version": "2.0.600",
+  "host": "example.com"
+}
+```
+
+
+## Make synchronous request to api and wait for result 
 swift.api.rpc.await
 [EXCHANGE, METHOD,JSONPARAMS]
 
-### Get orders history
+## Get orders history
 
-swift.api.rpc.0.trade.history
+Receive orders history
 
-### Get active orders
-swift.api.rpc.0.trade.active
+|  |  |
+|--------------------------------|---| 
+| Request path                   | **swift.api.rpc.[EXCHANGE_ID].trade.history** |
+| Request params                 | **None** |
+| Request params possible values | **None** |
+| Request example                |  ****swift.api.rpc.1.trade.history**** |
+| Response type                  |  [JSON object](#resonse-types) |
+#### Response example:
+```json
+{
+  "async_uid": "100000000",
+  "exchange_id" : "1",
+  "orders": [
+    {
+      "local_id": "hash_string",
+      "remote_id": "id_String",
+      "exchange_id": "1",
+      "market_id": "12",
+      "amount": "0.01000000",
+      "rate": "10000.0000",
+      "ts": "32123123123",
+      "status": "2",
+      "type": "sell",
+      "amount_left": "0.00000000",
+      "fee": "0.0002"
+    },
+    {
+      "local_id": "hash_string",
+      "remote_id": "id_String",
+      "exchange_id": "1",
+      "market_id": "12",
+      "amount": "0.01000000",
+      "rate": "10000.0000",
+      "ts": "32123123123",
+      "status": "2",
+      "type": "sell",
+      "amount_left": "0.00000000",
+      "fee": "0.0002"
+    }
+  ],
+  "success": "true"
+}
+```
 
-### Create new limit order
+## Get active orders
+
+Receive active (open) orders
+
+|  |  |
+|--------------------------------|---| 
+| Request path                   | **swift.api.rpc.[EXCHANGE_ID].trade.active** |
+| Request params                 | **None** |
+| Request params possible values | **None** |
+| Request example                |  ****swift.api.rpc.1.trade.active**** |
+| Response type                  |  [JSON object](#resonse-types) |
+#### Response example:
+```json
+{
+  "async_uid": "100000000",
+  "exchange_id" : "1",
+  "orders": [
+    {
+      "local_id": "hash_string",
+      "remote_id": "id_String",
+      "exchange_id": "1",
+      "market_id": "12",
+      "amount": "0.01000000",
+      "rate": "10000.0000",
+      "ts": "32123123123",
+      "status": "1",
+      "type": "sell",
+      "amount_left": "0.00000000",
+      "fee": "0.0002"
+    },
+    {
+      "local_id": "hash_string",
+      "remote_id": "id_String",
+      "exchange_id": "1",
+      "market_id": "12",
+      "amount": "0.01000000",
+      "rate": "10000.0000",
+      "ts": "32123123123",
+      "status": "1",
+      "type": "sell",
+      "amount_left": "0.00000000",
+      "fee": "0.0002"
+    }
+  ],
+  "success": "true"
+}
+```
+
+## Create new limit order
+
+Placing new order (limit)
+
+|  |  |
+|--------------------------------|---| 
+| Request path                   | **swift.api.rpc.[EXCHANGE_ID].trade.place** |
+| Request params                 | **[JSON object](#resonse-types)** |
+| Request params possible values | **[JSON object](#resonse-types)** |
+| Request example                |  ****swift.api.rpc.1.trade.place {"local_id":"string","type":"0","market_id":"11","amount":"0.0100000000","rate":"100.00000"}**** |
+| Response type                  |  [JSON object](#resonse-types) |
+#### Response example:
+```json
+{
+    "async_uid": "100000000",
+    "exchange_id" : "1",
+    "local_id": "hash_string",
+    "remote_id": "id_String",
+    "market_id": "12",
+    "amount": "0.01000000",
+    "rate": "10000.0000",
+    "ts": "32123123123",
+    "status": "2",
+    "type": "sell",
+    "amount_left": "0.00000000",
+    "fee": "0.0002"
+    "success": "true"
+}
+```
+
 swift.api.rpc.0.trade.place
 [JSONPARAMS]
 

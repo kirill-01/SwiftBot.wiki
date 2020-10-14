@@ -1,6 +1,6 @@
 # Android application manual
 
-[[images/app_settings.jpg | width=640]]
+<img src="images/app_settings.jpg" width=50%>
 
 ---
 
