@@ -1,8 +1,8 @@
 * [[Home]]
-* * [[Install]]
-* * [[Build]]
-* [[Exchanges]]
+  * [[Install]]
+  * [[Build]]
+* [[Exchanges list]]
 * [[API]]
-* * [[Exchange RPC]]
-* * [[System RPC]]
+  * [[Exchanges]]
+  * [[System]]
 
