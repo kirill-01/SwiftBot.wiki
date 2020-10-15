@@ -1,1 +1,1 @@
-# Footer links
+#### [[Installation]] / [[Build from sources]] / [Supported exchanges](Exchanges-list) / [[Security recommendations]]

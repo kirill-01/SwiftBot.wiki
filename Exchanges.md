@@ -1,1 +1,0 @@
-# SWIFT.bot API - Exchanges

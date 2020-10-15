@@ -1,7 +1,5 @@
 ## Automated trading system for cryptocurrency exchanges written in C++
 
-### [[Installation]] / [[Build from sources]] / [Supported exchanges](Exchanges-list) / [[Security recommendations]]
-
 #### Features
 * Fast async interaction with exchanges API
 * Scalable microservices pattern
