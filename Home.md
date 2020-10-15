@@ -1,10 +1,17 @@
 ## Automated trading system for cryptocurrency exchanges written in C++
 
-#### Features
+[![GitHub release](https://img.shields.io/github/release/Naereen/StrapDown.js.svg)](https://github.com/Wounderer/SwiftBot/releases/)
+[![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](http://perso.crans.org/besson/LICENSE.html)
+[![Open Source? Yes!](https://badgen.net/badge/Open%20Source%20%3F/Yes%21/blue?icon=github)](https://github.com/Naereen/badges/)
+
+## Features
 * Fast async interaction with exchanges API
 * Scalable microservices pattern
 * Arbitrage trading out-of-the-box
 * Single async API for all supported cryptocurrency exchanges
+## Arbitrage trading
+
+## Standalone system
 
 ## Documentation
 * [[API]]

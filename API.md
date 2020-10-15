@@ -3,7 +3,7 @@ Unified procedures to call exchange API methods
 ## Trading
 Working with orders
 ### Get order information
-***swiftbot.api.rpc.vla***
+**swiftbot.api.rpc.vla**
 
 Params (JSON object)
 

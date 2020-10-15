@@ -1,1 +1,1 @@
-#### [[Installation]] / [[Build from sources]] / [Supported exchanges](Exchanges-list) / [[Security recommendations]]
+#### [[Installation]](Install) / [[Build from sources]](Build) / [Supported exchanges](Exchanges-list) / [[Security]]
