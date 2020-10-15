@@ -17,10 +17,10 @@
 
 
 ## Documentation
-* [API](Documentation)
-  * [Exchange RPC](API#exchanges-RPC)
+* [[API]]
+  * Exchange RPC
     * Trading
-      * Get order information
+      * [Get order information]()
       * Create new order
       * Cancel active order
       * Get active orders list
