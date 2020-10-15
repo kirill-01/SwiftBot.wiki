@@ -1,1 +1,1 @@
-# SWIFT.bot supported exchanges
+# SWIFT.bot API - Exchanges
