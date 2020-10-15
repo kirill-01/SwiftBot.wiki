@@ -1,75 +1,67 @@
-# SWIFT.bot - Automated trading system for cryptocurrency exchanges written in C++
+## Automated trading system for cryptocurrency exchanges written in C++
 
 ### [[Installation]] / [[Build from sources]] / [Supported exchanges](Exchanges-list) / [[Security recommendations]]
 
-* Designed to run on a dedicated server
-* System security and anonymity are completely in your hands
-* The system was designed and developed for the fastest possible interaction with exchanges
-* Microservices architecture allows you to scale the system, run it on several independent servers and is maximally fault-tolerant
-* Targets arbitrage trading
-* Provides a unified API (WebSocket, Rest, Webhooks) for working with all supported exchanges, allowing you to integrate **SWIFT.bot** into your own project.
-* Fully independent and isolated
-* For developers and integrators - requires skills and knowledge in programming and system administration
-* The security of your funds depends entirely on the correctness of the security settings of exchange accounts
-* Asynchronous system of calls to API methods of exchanges
-* Optimized networking subsystem
-* Has android application for system management and constant monitoring
-
+#### Features
+* Fast async interaction with exchanges API
+* Scalable microservices pattern
+* Arbitrage trading out-of-the-box
+* Single async API for all supported cryptocurrency exchanges
 
 ## Documentation
 * [[API]]
-  * Exchange RPC
-    * Trading
-      * [Get order information]()
-      * Create new order
-      * Cancel active order
-      * Get active orders list
-      * Get trade history
-      * Get trading fee
-    * Finances
-      * Get balances
-      * Get deposits history
-      * Get deposit address
-      * Get withdraws history
-      * Create new withdrawal
-    * Public
-      * Get currencies
-      * Get markets
-      * Get orderbooks
-  * System RPC
-    * Service
-      * Execute command on host
-      * Send android notification
-      * Add android user tag
-      * Add exchange API method status
-      * Get exchange API states and stats
-    * Logger
-      * Get latest logs and errors records
-      * Add error record
-      * Add log record
-    * Balances
-      * Get balances information
-      * Get balances history
-    * Orders
-      * Get active orders
-      * Get orders history
-      * Get trading summary
-    * Orderbooks
-      * Get records
-    * Modules
-      * Get status
-      * Commands
-        * Start module
-        * Pause module
-        * Restart module
-  * Events topics
-    * Balances events
-    * Orders events
-    * System events
-  * System topics
-  * Watchdog
-  * Logger topics
-    * Logs
-      * Errors
-      * Orderbooks
+  * [Exchange RPC](API#get-order-information)
+    * [Trading](API#get-order-information)
+      * [Get order information](API#get-order-information)
+      * [Create new order](API#get-order-information)
+      * [Cancel active order](API#get-order-information)
+      * [Get active orders list](API#get-order-information)
+      * [Get trade history](API#get-order-information)
+      * [Get trading fee](API#get-order-information)
+    * [Finances](API#get-order-information)
+      * [Get balances](API#get-order-information)
+      * [Get deposits history](API#get-order-information)
+      * [Get deposit address](API#get-order-information)
+      * [Get withdraws history](API#get-order-information)
+      * [Create new withdrawal](API#get-order-information)
+    * [Public](API#get-order-information)
+      * [Get currencies](API#get-order-information)
+      * [Get markets](API#get-order-information)
+      * [Get orderbooks](API#get-order-information)
+  * [System RPC](API#get-order-information)
+    * [Service](API#get-order-information)
+      * [Execute command on host](API#get-order-information)
+      * [Send android notification](API#get-order-information)
+      * [Add android user tag](API#get-order-information)
+      * [Add exchange API method status](API#get-order-information)
+      * [Get exchange API states and stats](API#get-order-information)
+    * [Logger](API#get-order-information)
+      * [Get latest logs and errors records](API#get-order-information)
+      * [Add error record](API#get-order-information)
+      * [Add log record](API#get-order-information)
+    * [Balances](API#get-order-information)
+      * [Get balances information](API#get-order-information)
+      * [Get balances history](API#get-order-information)
+    * [Orders](API#get-order-information)
+      * [Get active orders](API#get-order-information)
+      * [Get orders history](API#get-order-information)
+      * [Get trading summary](API#get-order-information)
+    * [Orderbooks](API#get-order-information)
+      * [Get records](API#get-order-information)
+    * [Modules](API#get-order-information)
+      * [Get status](API#get-order-information)
+      * [Commands](API#get-order-information)
+        * [Start module](API#get-order-information)
+        * [Pause module](API#get-order-information)
+        * [Restart module](API#get-order-information)
+  * [Events topics](API#get-order-information)
+    * [Balances events](API#get-order-information)
+    * [Orders events](API#get-order-information)
+    * [System events](API#get-order-information)
+  * [System topics](API#get-order-information)
+  * [Watchdog](API#get-order-information)
+  * [Logger topics](API#get-order-information)
+    * [Logs](API#get-order-information)
+      * [Errors](API#get-order-information)
+      * [Orderbooks](API#get-order-information)
 
