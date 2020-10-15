@@ -1,12 +1,23 @@
-# SWIFT.bot - 
+# SWIFT.bot - Automated trading system for cryptocurrency exchanges written in C++
 
-* SWIFT.bot usage
-  * [[Install]]
-  * [[Build]]
-* Exchanges
-  * [[Supported exchanges]]
-  * [[Security recommendations]]
-* [[API]]
+### [[Installation]] / [[Build from sources]] / [Supported exchanges](Exchanges-list) / [[Security recommendations]]
+
+* Designed to run on a dedicated server
+* System security and anonymity are completely in your hands
+* The system was designed and developed for the fastest possible interaction with exchanges
+* Microservices architecture allows you to scale the system, run it on several independent servers and is maximally fault-tolerant
+* Targets arbitrage trading
+* Provides a unified API (WebSocket, Rest, Webhooks) for working with all supported exchanges, allowing you to integrate **SWIFT.bot** into your own project.
+* Fully independent and isolated
+* For developers and integrators - requires skills and knowledge in programming and system administration
+* The security of your funds depends entirely on the correctness of the security settings of exchange accounts
+* Asynchronous system of calls to API methods of exchanges
+* Optimized networking subsystem
+* Has android application for system management and constant monitoring
+
+
+## Documentation
+* [API](Documentation)
   * [Exchange RPC](API#exchanges-RPC)
     * Trading
       * Get order information
