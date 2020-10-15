@@ -1,0 +1,1 @@
+# Building SWIFT.bot from sources
